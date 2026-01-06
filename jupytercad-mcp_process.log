@@ -1,0 +1,4 @@
+[2026-01-06 10:50:16] [开始] 重新执行jupytercad-mcp项目流程
+[2026-01-06 10:50:59] [完成] 阅读代码：这是一个Python MCP服务端项目，使用FastMCP框架，提供JupyterCAD控制工具
+[2026-01-06 10:51:10] [完成] 修正pyproject.toml配置：name字段和Homepage字段已修正
+[2026-01-06 10:51:26] [完成] 构建项目：成功生成 iflow_mcp_asmith26_jupytercad_mcp-0.1.1.tar.gz 和 .whl 文件
